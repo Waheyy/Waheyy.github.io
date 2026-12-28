@@ -1,1 +1,1 @@
-The blog lives at [wahey.win][wahey.win] now 
+The blog lives at <https://wahey.win> now 
